@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      .card{
+        margin-top: 100px;
+        height: 530px;
+        width: 500px;
+        background-color: #848181;
+        text-align: center;
+        box-shadow:0 0 10px #5d5757;
+      }
+      #i1 ,#i2{
+        box-shadow: 0 0 15px rgb(165, 163, 163);
+        border: none;
+      }
+        .btn1{
+          width: 55px;
+          height: 55px;
+          background-color: #111010;
+          color: aliceblue;
+          border: 1px solid black;
+          border-radius: 50%;
+          /* margin: 10px; */
+          font-size: 20px;
+          margin:2px;
+          box-shadow: 0 0 10px rgb(206, 204, 204);
+
+        }
+        .btns{
+          justify-content: space-around;
+          
+        }
+        .op{
+          height: 80px;
+          width: 200px;
+          background-color: #b0e8a3;
+          text-align: center;
+          box-shadow: 0 0 15px rgb(83, 174, 141);
+
+
+        }
+      .ops{
+        text-align: center;
+      }
+
+    </style>
+    <script>
+      function sum(){
+        let a = parseInt(document.getElementById('i1').value);
+        let b = parseInt(document.getElementById('i2').value);
+        document.getElementById('res').innerHTML = `sum is ${a+b}`;
+        document.getElementById('i1').value = " ";
+        document.getElementById('i2').value = " ";
+      }
+      function substract(){
+        let a = parseInt(document.getElementById('i1').value);
+        let b = parseInt(document.getElementById('i2').value);
+        document.getElementById('res').innerHTML = `substract is ${a-b}`;
+        document.getElementById('i1').value = " ";
+        document.getElementById('i2').value = " ";
+      }
+      function multi(){
+        let a = parseInt(document.getElementById('i1').value);
+        let b = parseInt(document.getElementById('i2').value);
+        document.getElementById('res').innerHTML = `multiplication is ${a*b}`;
+        document.getElementById('i1').value = " ";
+        document.getElementById('i2').value = " ";
+      }
+      function devide(){
+        let a = parseInt(document.getElementById('i1').value);
+        let b = parseInt(document.getElementById('i2').value);
+        document.getElementById('res').innerHTML = `devide is ${parseInt(a/b)}`;
+        document.getElementById('i1').value = " ";
+        document.getElementById('i2').value = " ";
+      }
+      function module(){
+        let a = parseInt(document.getElementById('i1').value);
+        let b = parseInt(document.getElementById('i2').value);
+        document.getElementById('res').innerHTML = `module is ${a%b}`;
+        document.getElementById('i1').value = " ";
+        document.getElementById('i2').value = " ";
+      }
+      
+    </script>
+
+  </head>
+  <body>
+    <div class="container">
+      <div class="row ">
+        <div class="col-sm-4 "></div>
+        <div class="col-sm-4">
+          <div class="card p-5">
+            <input type="text" name="" class="p-4 m-3" id="i1">
+            <input type="text" name="" class="p-4 m-3" id="i2">
+            <div class="btns d-flex px-5 mt-4 ">
+              <button class="btn1" onclick="sum()">+</button>
+            <button class="btn1" onclick="substract()">-</button>
+            <button class="btn1" onclick="multi()">*</button>
+            <button class="btn1" onclick="devide()">/</button>
+            <button class="btn1" onclick="module()">%</button>
+            </div>
+            <div class="ops">
+              <h3 class="op mx-auto mt-5" id="res"></h3>
+            </div>
+            
+            
+          </div>
+        </div>
+        <div class="col-sm-4"></div>
+      </div>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
