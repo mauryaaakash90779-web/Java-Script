@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day</title>
+    <script>
+      let day = parseInt(window.prompt("Enter the Days"));
+      let year = parseInt(day / 365);
+      let remainingDays = day - (year * 365);
+       let month = parseInt(remainingDays / 30);
+       remainingDays = remainingDays - (month * 30);
+      let week = parseInt(remainingDays / 7);
+      let reDay = remainingDays - (week * 7);
+      window.alert(year + " year " +month +" Month "+ week + " weeks " + reDay + " days");
+    </script>
+  </head>
+  <body>
+
+  </body>
+</html>
