@@ -1,0 +1,35 @@
+<script>
+  let arr = [10,20,30,40,50];
+  // let a = arr.splice(1,1,100);
+  // console.log(arr);
+  // console.log(a);
+
+  // let a = arr.map(function(num){
+  //   return num*2;
+  // })
+  // console.log(a);
+
+  // let a = arr.filter(function(num){
+  //   return arr>30;
+  // })
+  // console.log(a);
+
+  let students = [
+    {name:"akash",marks:50},
+    {name:"abhay",marks:70},
+    {name:"abhinav",marks:60},
+    {name:"raj",marks:90},
+  ];
+
+  let res = students.filter((str)=>{
+    return str.marks>60;
+  }).map((str)=>{
+    return str.name;
+  })
+console.log(res);
+</script>
+
+<!-- 
+splice(startIndex,deleteCount,e1,e2,....);
+map()
+-->
