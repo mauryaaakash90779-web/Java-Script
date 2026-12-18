@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>function</title>
+</head>
+<body>
+  <!-- 
+  1. Named function
+  2. Function Expressions
+   -->
+
+
+
+
+
+   <script>
+    //named function
+
+    // function greet(){
+    //   console.log("hello");
+    // }
+    // greet();
+
+
+    // anonymous function (function expression without function named)
+
+    // let greet = function(){
+    //   console.log("hello");
+    // }
+    // greet();
+
+
+    //  function expression with function named
+
+    // let greet = function myFun(){
+    //   console.log("hello");
+    // }
+    // greet();
+
+
+    //arrow fuunction
+
+    // let greet = ()=>{
+    //   console.log("hello");
+    // }
+    // greet();
+
+    // let c = (n)=> n*n;
+    // console.log(c(5));
+
+    //Imediatly invoked function expressions
+    // (function(){
+    //   console.log("akash");
+    // })
+    // ();
+
+
+    //call back function
+    function add(a,b){
+      return a+b;
+    }
+
+    //higher order function
+    function calculate(a,b,callback){
+      return callback(a,b);
+    }
+
+    console.log(calculate(5,6,add))
+
+   </script>
+</body>
+</html>
