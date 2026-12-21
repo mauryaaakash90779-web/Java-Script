@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // callback hell
+      function getdata(data, getNextData) {
+        setTimeout(() => {
+          console.log("data = ", data);
+          if (getNextData) {
+            getNextData();
+          }
+        }, 3000);
+      }
+
+      //Callback hell
+      getdata(1, () => {
+        console.log("Fetching fata 2...");
+        getdata(2, () => {
+          console.log("Fetching fata 3...");
+          getdata(3, () => {
+            console.log("Fetching fata 4...");
+            getdata(4, () => {
+              console.log("Fetching fata 5...");
+              getdata(5, () => {
+                console.log("Fetching fata 6...");
+                getdata(6);
+              });
+            });
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
